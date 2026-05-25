@@ -1,0 +1,63 @@
+==> Logging to /home/tawan/.ctf-tools/install-2026-05-18_092023.log
+==> PEP 668 detected — creating virtualenv at /home/tawan/.ctf-tools/venv
+==> Activated virtualenv: /home/tawan/.ctf-tools/venv
+==> To reuse: source /home/tawan/.ctf-tools/venv/bin/activate
+==> Python: 32/32 packages to install (0 skipped)
+==> Attempting batch install of 32 packages
+WARNING: Batch install failed — falling back to individual installs
+WARNING: pip install failed: angr
+==> apt: 13/27 packages to install (14 skipped)
+==> Updating apt package lists
+WARNING: apt-get update failed
+WARNING: apt install failed: gdb
+WARNING: apt install failed: foremost
+WARNING: apt install failed: ffmpeg
+WARNING: apt install failed: pcapfix
+WARNING: apt install failed: dnsutils
+WARNING: apt install failed: strace
+WARNING: apt install failed: ltrace
+WARNING: apt install failed: jq
+WARNING: apt install failed: apktool
+WARNING: apt install failed: upx
+WARNING: apt install failed: qemu-system-x86
+WARNING: apt install failed: sagemath
+WARNING: apt install failed: qrencode
+==> gems: 3/3 to install
+WARNING: go not found — skipping Go tool installs (install Go to enable)
+Manual installs (cannot be automated reliably):
+  pwndbg     — Linux: https://github.com/pwndbg/pwndbg
+               macOS: brew install pwndbg/tap/pwndbg-gdb
+  RsaCtfTool — git clone https://github.com/RsaCtfTool/RsaCtfTool
+  SageMath   — Linux: apt install sagemath
+               macOS: brew install --cask sage
+  steghide   — Linux: apt install steghide
+               Homebrew not available
+  pycdc      — git clone https://github.com/zrax/pycdc && cmake . && make
+               (Python 3.9+ bytecode decompiler; uncompyle6 only supports <=3.8)
+  dnSpy      — https://github.com/dnSpy/dnSpy (Windows/.NET only)
+
+========================================
+ Install Summary
+========================================
+ Installed: 28
+ Skipped:   15 (already present)
+ Failed:    14
+
+ Failed packages:
+   - pip:angr
+   - apt:gdb
+   - apt:foremost
+   - apt:ffmpeg
+   - apt:pcapfix
+   - apt:dnsutils
+   - apt:strace
+   - apt:ltrace
+   - apt:jq
+   - apt:apktool
+   - apt:upx
+   - apt:qemu-system-x86
+   - apt:sagemath
+   - apt:qrencode
+========================================
+ Full log: /home/tawan/.ctf-tools/install-2026-05-18_092023.log
+========================================
