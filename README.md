@@ -90,3 +90,16 @@ Repository นี้คือศูนย์กลางความรู้เ
 สำหรับใครที่ได้รับแชร์ Repository นี้ไป:
 1.  แนะนำให้อ่าน **[CTF_QUICKSTART.md](./CTF_QUICKSTART.md)** เพื่อทำความเข้าใจลำดับขั้นตอนการเริ่มเขียน Exploit
 2.  หากใช้งานร่วมกับ AI Coding Agent สามารถ Copy เนื้อหาใน **[AGENT_BRIEFING.md](./AGENT_BRIEFING.md)** ส่งเป็น Prompt แรกสุดในแชท เพื่อให้ตัว Agent เข้าใจโครงสร้างไดเรกทอรีนี้ได้อย่างสมบูรณ์แบบ
+
+---
+
+## 🎖️ แหล่งข้อมูลอ้างอิงและเครดิต (Credits & References)
+คลังข้อมูลอ้างอิงภายนอก (References) และชุดเครื่องมือใน Repository นี้ได้รับการรวบรวมและพัฒนามาจากโอเพนซอร์สโปรเจกต์ระดับโลก ดังต่อไปนี้:
+
+*   **[PayloadsAllTheThings](https://github.com/swisskyrepo/PayloadsAllTheThings)** - พัฒนาโดย [swisskyrepo](https://github.com/swisskyrepo)
+*   **[HackTricks](https://github.com/carlospolop/hacktricks)** - พัฒนาโดย [carlospolop](https://github.com/carlospolop)
+*   **[GTFOBins](https://github.com/GTFOBins/GTFOBins.github.io)** - รวบรวมโดยโปรเจกต์ [GTFOBins](https://github.com/GTFOBins)
+*   **[LOLBAS](https://github.com/LOLBAS-Project/LOLBAS)** - รวบรวมโดยโปรเจกต์ [LOLBAS-Project](https://github.com/LOLBAS-Project)
+*   **[ctf-skills](https://github.com/ljagiello/ctf-skills)** - พัฒนาโดย [ljagiello](https://github.com/ljagiello)
+
+*ขอขอบคุณเหล่านักพัฒนาและชุมชน Cyber Security ทุกท่านสำหรับคลังข้อมูลคุณภาพเพื่อการศึกษาเหล่านี้ครับ* 🙏
