@@ -10,7 +10,7 @@
 ```
 1. อ่าน ~/Cheat_docs/AGENT_BRIEFING.md       → เข้าใจ context และ environment
 2. อ่าน ~/Cheat_docs/CTF_WORKFLOW.md          → ไฟล์นี้ เข้าใจ workflow
-3. อ่าน SKILL.md ของ skill ที่เกี่ยวข้อง    → ~/Desktop/.agents/skills/[skill]/SKILL.md
+3. อ่าน SKILL.md ของ skill ที่เกี่ยวข้อง    → ~/Cheat_docs/skills/[skill]/SKILL.md
 4. ขอข้อมูลโจทย์จากผู้ใช้ถ้ายังไม่มี
 ```
 
@@ -245,5 +245,5 @@ python3 -m volatility3.vol -f memory.dmp windows.pslist
 ~/Cheat_docs/AGENT_BRIEFING.md    ← context/environment ทั้งหมด
 ~/Cheat_docs/CTF_WORKFLOW.md      ← ไฟล์นี้ — workflow
 ~/Desktop/CTF_QUICKSTART.md       ← quick reference สำหรับผู้ใช้
-~/Desktop/.agents/skills/[skill]/SKILL.md  ← skill เฉพาะทาง
+~/Cheat_docs/skills/[skill]/SKILL.md  ← skill เฉพาะทาง
 ```

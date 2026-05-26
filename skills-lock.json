@@ -1,6 +1,60 @@
 {
   "version": 1,
   "skills": {
+    "ctf-crypto": {
+      "source": "ljagiello/ctf-skills",
+      "sourceType": "github",
+      "skillPath": "skills/ctf-crypto/SKILL.md",
+      "computedHash": "a2721c027ee399caa866586f8a28bc04f3130445fda55a909b7390d85eb7cfc1"
+    },
+    "ctf-forensics": {
+      "source": "ljagiello/ctf-skills",
+      "sourceType": "github",
+      "skillPath": "skills/ctf-forensics/SKILL.md",
+      "computedHash": "7661bc4c06411759f89f8c765c491d556be38315f966a2d1e30b54c96e4e08f3"
+    },
+    "ctf-malware": {
+      "source": "ljagiello/ctf-skills",
+      "sourceType": "github",
+      "skillPath": "skills/ctf-malware/SKILL.md",
+      "computedHash": "3a73e3ea43b2a39d146e4af7616b8a8ed29a92c77485ce3a85788512bebf7a67"
+    },
+    "ctf-misc": {
+      "source": "ljagiello/ctf-skills",
+      "sourceType": "github",
+      "skillPath": "skills/ctf-misc/SKILL.md",
+      "computedHash": "7c93032c00d982370a77cd12e418410155bd69737bdce2c531f029009f284487"
+    },
+    "ctf-osint": {
+      "source": "ljagiello/ctf-skills",
+      "sourceType": "github",
+      "skillPath": "skills/ctf-osint/SKILL.md",
+      "computedHash": "a78f55e0162d3b09bc57456676ce0595d89a350b91e7496c1aedfaec458e21f9"
+    },
+    "ctf-pwn": {
+      "source": "ljagiello/ctf-skills",
+      "sourceType": "github",
+      "skillPath": "skills/ctf-pwn/SKILL.md",
+      "computedHash": "7a903ffd70138e02869977d25732dd82bbf2acfecce0cfe15507a971e99d27ea"
+    },
+    "ctf-reverse": {
+      "source": "ljagiello/ctf-skills",
+      "sourceType": "github",
+      "skillPath": "skills/ctf-reverse/SKILL.md",
+      "computedHash": "e73cd18a00405ac1ea9cc26d01f79b9dde5db4db6ff46e57b0ff524b19fbd0c1"
+    },
+    "ctf-web": {
+      "source": "ljagiello/ctf-skills",
+      "sourceType": "github",
+      "skillPath": "skills/ctf-web/SKILL.md",
+      "computedHash": "3fd4cafdb39b6aa235197991e9df16a71b5012fc727abf17a314b441b8460ccd"
+    },
+    "ctf-writeup": {
+      "source": "ljagiello/ctf-skills",
+      "sourceType": "github",
+      "skillPath": "skills/ctf-writeup/SKILL.md",
+      "computedHash": "e3f43f41e3b44dcacdbdd18f42c1fb7049788cafb351a2c3edd2e598703b9a42"
+    },
     "git-commit": {
       "source": "github/awesome-copilot",
       "sourceType": "github",
@@ -12,6 +66,12 @@
       "sourceType": "github",
       "skillPath": "skills/readme-i18n/SKILL.md",
       "computedHash": "667e1a9ec1be5d8cd28113558740af67861e372792587bf0e65d14ddebbcf38e"
+    },
+    "solve-challenge": {
+      "source": "ljagiello/ctf-skills",
+      "sourceType": "github",
+      "skillPath": "skills/solve-challenge/SKILL.md",
+      "computedHash": "3001bc2e33eced5f1a9b2886d9898b349162ad6b8b5c7f40f249d3493c22046c"
     }
   }
 }

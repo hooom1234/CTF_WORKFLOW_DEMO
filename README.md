@@ -47,9 +47,21 @@ Repository นี้คือศูนย์กลางความรู้เ
 ```text
 .
 ├── .agents/                    # ค่ากำหนดและตัวเสริมสำหรับ AI Coding Agent (Agent Skills)
-│   └── skills/
-│       ├── git-commit          # สกิลช่วยเขียน commit message ในรูปแบบ Conventional Commits
-│       └── readme-i18n         # สกิลจัดการแปลเอกสาร README หลายภาษา
+│   ├── skills/
+│   │   ├── ctf-crypto          # สกิลวิเคราะห์และทำโจทย์ Cryptography
+│   │   ├── ctf-forensics       # สกิลวิเคราะห์และทำโจทย์ Forensics
+│   │   ├── ctf-malware         # สกิลวิเคราะห์และทำโจทย์ Malware Analysis
+│   │   ├── ctf-misc            # สกิลวิเคราะห์และทำโจทย์ Misc / Pyjail / Encodings
+│   │   ├── ctf-osint           # สกิลวิเคราะห์และทำโจทย์ OSINT / Recon
+│   │   ├── ctf-pwn             # สกิลวิเคราะห์และทำโจทย์ Pwn / Binary Exploitation
+│   │   ├── ctf-reverse         # สกิลวิเคราะห์และทำโจทย์ Reverse Engineering
+│   │   ├── ctf-web             # สกิลวิเคราะห์และทำโจทย์ Web Exploitation
+│   │   ├── ctf-writeup         # สกิลสรุปและเขียน Writeup
+│   │   ├── git-commit          # สกิลช่วยเขียน commit message ในรูปแบบ Conventional Commits
+│   │   ├── readme-i18n         # สกิลจัดการแปลเอกสาร README หลายภาษา
+│   │   └── solve-challenge     # สกิลวิเคราะห์และตรวจสอบโจทย์เพื่อหาแนวทาง
+│   └── workflows/
+│       └── ctf.md              # เวิร์กโฟลว์จำลองสำหรับเริ่มโจทย์ CTF
 ├── Cryptography/               # สรุปสูตรและเทคนิคการถอดรหัส (Crypto)
 ├── Misc_Forensics/             # เทคนิคการสืบค้นและกู้คืนไฟล์ (Forensics / Misc)
 ├── Network_Forensics/          # การวิเคราะห์ Network Packet และการเจาะระบบเครือข่าย

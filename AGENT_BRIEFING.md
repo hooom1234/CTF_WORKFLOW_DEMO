@@ -10,7 +10,7 @@
 | `~/Cheat_docs/AGENT_BRIEFING.md` | ← ไฟล์นี้ — context/environment |
 | `~/Cheat_docs/CTF_WORKFLOW.md` | Workflow ละเอียดทุก phase |
 | `~/Desktop/CTF_QUICKSTART.md` | Quick reference สำหรับผู้ใช้ |
-| `~/Desktop/.agents/skills/[skill]/SKILL.md` | Skill เฉพาะทางตาม category |
+| `~/Cheat_docs/skills/[skill]/SKILL.md` | Skill เฉพาะทางตาม category |
 
 ---
 
@@ -62,7 +62,7 @@ $HOME/
 
 ## 🧠 Agent Skills (ติดตั้งแล้ว)
 
-Path: `~/Desktop/.agents/skills/`
+Path: `~/Cheat_docs/skills/` (linked to `~/Desktop/.agents/skills/`)
 
 | Skill | ใช้เมื่อ |
 |---|---|
